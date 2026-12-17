@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlumniNetwork - Alumni Platform</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">🤝 AlumniNetwork</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#directory">Directory</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#jobs">Jobs</a></li>
+                <li><a href="#mentorship">Mentorship</a></li>
+                <li><a href="#fundraising">Fundraising</a></li>
+                <li><a href="#profile">Profile</a></li>
+                <li><a href="#admin">Admin</a></li>
+            </ul>
+        </div>
+    </nav>
+    <!-- Sections -->
+    <section id="home">
+        <h1>Welcome to AlumniNetwork</h1>
+        <p> Connect with your alumni community,
+            share opportunities and grow together.
+        </p>
+        <a href="#directory" class="join-btn">
+            Join Our Community.
+        </a>
+    </section>
+    <section id="directory">
+        <h2>Our Alumni</h2>
+        <p>Meet our amazing alumni community.</p>
+        <input 
+            type="text" 
+            id="searchInput" 
+            placeholder="Search alumni..."
+        >
+        <div class="alumni-container" id="alumni-list">
+        </div>
+    </section>
+    <section id="events">
+        <h2>Upcoming Events</h2>
+        <p>Explore our upcoming alumni events.</p>
+        <div class="events-container" id="events-list">
+        </div>
+    </section>
+    <section id="jobs">
+        <h2>Job Opportunities</h2>
+        <input
+            type="text"
+            id="jobSearch"
+            placeholder="Search jobs by role, company or location..."
+        >
+    <p>Explore career opportunities shared by our alumni.</p>
+        <div class="jobs-container" id="jobs-list">
+        </div>
+    
+    </section>
+    <section id="mentorship">
+    <h2>Mentorship Program</h2>
+    <p>Connect with experienced alumni and get career guidance.</p>
+
+    <div class="mentor-container">
+
+        <div class="mentor-card">
+            <h3>Arun Kumar</h3>
+            <p>Software Engineer</p>
+            <p>Experience: 5 Years</p>
+            <p>Mentor for: Web Development</p>
+            <button class="mentor-btn">Request Mentorship</button>
+        </div>
+
+        <div class="mentor-card">
+            <h3>Priya Sharma</h3>
+            <p>Data Scientist</p>
+            <p>Experience: 4 Years</p>
+            <p>Mentor for: Data Science</p>
+            <button class="mentor-btn">Request Mentorship</button>
+        </div>
+
+        <div class="mentor-card">
+            <h3>Rahul Verma</h3>
+            <p>Full Stack Developer</p>
+            <p>Experience: 6 Years</p>
+            <p>Mentor for: Full Stack Development</p>
+            <button class="mentor-btn">Request Mentorship</button>
+        </div>
+
+        <div class="mentor-card">
+            <h3>Sneha Reddy</h3>
+            <p>UI/UX Designer</p>
+            <p>Experience: 3 Years</p>
+            <p>Mentor for: UI/UX Design</p>
+            <button class="mentor-btn">Request Mentorship</button>
+        </div>
+
+        <div class="mentor-card">
+            <h3>Karthik Raj</h3>
+            <p>Cloud Engineer</p>
+            <p>Experience: 7 Years</p>
+            <p>Mentor for: Cloud Computing</p>
+            <button class="mentor-btn">Request Mentorship</button>
+        </div>
+
+    </div>
+</section>
+    </section>
+    <section id="fundraising">
+    <h2>Fundraising</h2>
+    <p>Support our institution and help future students.</p>
+
+    <div class="fundraising-container">
+
+        <div class="fundraising-card">
+            <h3>Support Student Education</h3>
+            <p>Your contribution can help students achieve their dreams.</p>
+            <p>Goal: ₹1,00,000</p>
+            <p>Raised: ₹65,000</p>
+            <button type="button" class="donate-btn">Learn More</button>
+        </div>
+
+        <div class="fundraising-card">
+            <h3>Scholarship for Students</h3>
+            <p>Help talented students continue their education.</p>
+            <p>Goal: ₹2,00,000</p>
+            <p>Raised: ₹1,20,000</p>
+            <button type="button" class="donate-btn">Learn More</button>
+        </div>
+
+        <div class="fundraising-card">
+            <h3>Campus Development Fund</h3>
+            <p>Support improvements to campus facilities.</p>
+            <p>Goal: ₹3,00,000</p>
+            <p>Raised: ₹1,80,000</p>
+            <button type="button" class="donate-btn">Learn More</button>
+        </div>
+
+        <div class="fundraising-card">
+            <h3>Digital Learning Initiative</h3>
+            <p>Help provide digital learning resources to students.</p>
+            <p>Goal: ₹1,50,000</p>
+            <p>Raised: ₹90,000</p>
+            <button type="button" class="donate-btn">Learn More</button>
+        </div>
+
+        <div class="fundraising-card">
+            <h3>Student Welfare Program</h3>
+            <p>Support students through educational assistance.</p>
+            <p>Goal: ₹2,50,000</p>
+            <p>Raised: ₹1,50,000</p>
+            <button type="button" class="donate-btn">Learn More</button>
+        </div>
+
+    </div>
+</section>
+    <section id="admin">
+        <h2>Admin Dashboard</h2>
+        <p>Manage the AlumniNetwork platform.</p>
+        <div class="admin-container">
+            <div class="admin-card">
+                <h3>Alumni Management</h3>
+                <p>View and manage alumni records.</p>
+                  <button class="admin-btn">Manage Alumni</button>
+            </div>
+        <div class="admin-card">
+            <h3>Events Management</h3>
+            <p>Create and manage events.</p>
+            <button class="admin-btn">Manage Events</button>
+        </div>
+
+        <div class="admin-card">
+            <h3>Job Management</h3>
+            <p>Manage job postings.</p>
+            <button class="admin-btn">Manage Jobs</button>
+        </div>
+    </div>
+    </section>
+    <script src="script.js"></script>
+    <!-- Alumni data stored in JavaScript array -->
+    <!-- Event data stored in JavaScript object -->
+</body>
+</html>

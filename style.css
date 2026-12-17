@@ -1,0 +1,356 @@
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* NAVIGATION BAR */
+
+.navbar {
+    background-color: #172554;
+    padding: 18px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 22px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #93c5fd;
+}
+
+/* HOME SECTION */
+
+#home {
+    text-align: center;
+    padding: 110px 20px;
+    background: linear-gradient(135deg, #dbeafe, #eff6ff);
+}
+
+#home h1 {
+    font-size: 42px;
+    color: #172554;
+    margin-bottom: 15px;
+}
+
+#home p {
+    font-size: 18px;
+    color: #475569;
+}
+
+.join-btn {
+    display: inline-block;
+    background-color: #172554;
+    color: white;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.join-btn:hover {
+    background-color: #2563eb;
+    transform: translateY(-3px);
+}
+
+/* COMMON SECTION DESIGN */
+
+section {
+    padding: 65px 20px;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 32px;
+    color: #172554;
+    margin-bottom: 12px;
+}
+
+section > p {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+/* ALUMNI DIRECTORY */
+
+#directory {
+    text-align: center;
+}
+
+.alumni-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.alumni-card {
+    background: white;
+    padding: 25px;
+    width: 280px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.alumni-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.alumni-card h3 {
+    color: #172554;
+    margin-bottom: 12px;
+}
+
+.alumni-card p {
+    margin: 8px 0;
+    color: #555;
+}
+
+/* COMMON CARD DESIGN */
+
+.job-card,
+.mentor-card,
+.fundraising-card,
+.profile-card,
+.admin-card,
+.events-container > div {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    margin: 12px;
+    transition: 0.3s;
+}
+
+.job-card:hover,
+.mentor-card:hover,
+.fundraising-card:hover,
+.profile-card:hover,
+.admin-card:hover,
+.events-container > div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+section h3 {
+    color: #172554;
+    margin-bottom: 12px;
+}
+
+/* EVENTS */
+
+.events-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.events-container > div {
+    width: 320px;
+}
+
+/* JOBS */
+
+.jobs-container,
+.mentor-container,
+.admin-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.job-card,
+.mentor-card,
+.admin-card {
+    width: 280px;
+}
+
+/* FUNDRAISING */
+
+.fundraising-card {
+    max-width: 650px;
+    margin: 20px auto;
+}
+
+/* PROFILE */
+
+.profile-card {
+    max-width: 450px;
+    margin: 20px auto;
+}
+
+/* BUTTON DESIGN */
+
+section button {
+    background: #172554;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+section button:hover {
+    background: #2563eb;
+    transform: translateY(-2px);
+}
+
+/* SEARCH BOX */
+
+#jobSearch,
+#searchInput {
+    width: 80%;
+    max-width: 500px;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    margin: 20px auto;
+    font-size: 15px;
+    outline: none;
+}
+
+#jobSearch:focus,
+#searchInput:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 5px rgba(37,99,235,0.2);
+}
+
+/* SPECIAL BUTTONS */
+
+.mentor-btn,
+#donateBtn,
+#editProfileBtn,
+.admin-btn,
+.register-btn,
+.apply-btn {
+    background-color: #172554;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.mentor-btn:hover,
+#donateBtn:hover,
+#editProfileBtn:hover,
+.admin-btn:hover,
+.register-btn:hover,
+.apply-btn:hover {
+    background-color: #2563eb;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 15px;
+    }
+
+    .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    #home {
+        padding: 75px 15px;
+    }
+
+    #home h1 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 45px 15px;
+    }
+
+    section h2 {
+        font-size: 26px;
+    }
+
+    .alumni-container,
+    .events-container,
+    .jobs-container,
+    .mentor-container,
+    .admin-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .alumni-card,
+    .job-card,
+    .mentor-card,
+    .admin-card,
+    .events-container > div {
+        width: 90%;
+        max-width: 350px;
+    }
+
+    .fundraising-card,
+    .profile-card {
+        width: 90%;
+    }
+
+    #jobSearch,
+    #searchInput {
+        width: 95%;
+    }
+}
